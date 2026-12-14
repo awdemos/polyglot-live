@@ -47,3 +47,7 @@ node server/token-server.mjs     # Start local token server (requires GEMINI_API
 ## DEPLOYMENT
 
 No Dagger module or recognized deployment configuration was found. This is a local-developer / tester build loaded via Chrome's unpacked-extension flow; it is not published on the Chrome Web Store.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
